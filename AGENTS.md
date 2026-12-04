@@ -28,3 +28,13 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Copilot boundary: UI code calls only `requestCopilotPlan` from `src/services/copilotApi.ts`; types live in `src/types/copilot.ts` and their field names are the backend contract. Why: the team swaps the stub for one `fetch('/api/copilot')` call.
+- `src/services/copilotPreviewStub.ts` is a temporary canned-response stub. Never grow it into real recommendation, planning or safety logic, and never add AI/LLM calls. Why: the real Copilot is built by the team elsewhere.
+- Exhibits come from `src/data/catalog.json` through helpers in `src/data/museum.ts`; `reality_status` drives all styling (`archive` tokens = historical, `future` tokens = fictional). Why: history and fiction must never look alike.
+- Session state (profile draft, visited exhibits, Copilot response, tour) lives in `src/state/museum.tsx`, in memory only. Why: no login, no persistence.
+- Views are routes: `/` (3D tunnel), `/parcours` (accessible list), `/copilote` (transparency page). Shared header, Copilot panel and dialogs are mounted in `__root.tsx`.
+- The tunnel (`src/components/museum/Tunnel.tsx`) is CSS 3D with real DOM buttons, driven by one requestAnimationFrame loop writing styles through refs; do not move per-frame values into React state. Why: cards stay keyboard- and screen-reader-accessible, and scrolling stays smooth.
+- Interface copy is French. No video iframes on cards; media are external links in the detail dialog.

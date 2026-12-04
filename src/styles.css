@@ -70,78 +70,73 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-archive: var(--archive);
+  --color-archive-surface: var(--archive-surface);
+  --color-future: var(--future);
+  --color-future-surface: var(--future-surface);
+  --color-future-wall: var(--future-wall);
+  --color-status-allow: var(--status-allow);
+  --color-status-clarify: var(--status-clarify);
+  --color-status-warn: var(--status-warn);
+  --color-status-refuse: var(--status-refuse);
+  --font-sans: "Jost", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --shadow-plaque: var(--plaque-shadow);
+  --ease-museum: var(--museum-ease);
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
-}
-
-.dark {
   color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --radius: 0.375rem;
+  /* Night gallery: warm near-black walls, parchment ink, brass for the archive, phosphor for the future. */
+  --background: oklch(0.16 0.014 60);
+  --foreground: oklch(0.95 0.018 82);
+  --card: oklch(0.205 0.017 62);
+  --card-foreground: oklch(0.95 0.018 82);
+  --popover: oklch(0.19 0.016 62);
+  --popover-foreground: oklch(0.95 0.018 82);
+  --primary: oklch(0.81 0.1 82);
+  --primary-foreground: oklch(0.17 0.02 60);
+  --secondary: oklch(0.26 0.02 62);
+  --secondary-foreground: oklch(0.95 0.018 82);
+  --muted: oklch(0.235 0.016 62);
+  --muted-foreground: oklch(0.77 0.025 78);
+  --accent: oklch(0.29 0.028 70);
+  --accent-foreground: oklch(0.95 0.018 82);
+  --destructive: oklch(0.7 0.17 25);
+  --destructive-foreground: oklch(0.16 0.014 60);
+  --border: oklch(0.37 0.025 70);
+  --input: oklch(0.42 0.025 70);
+  --ring: oklch(0.86 0.1 82);
+  --chart-1: oklch(0.81 0.1 82);
+  --chart-2: oklch(0.84 0.12 190);
+  --chart-3: oklch(0.8 0.14 150);
+  --chart-4: oklch(0.82 0.11 240);
+  --chart-5: oklch(0.72 0.17 25);
+  --sidebar: oklch(0.19 0.016 62);
+  --sidebar-foreground: oklch(0.95 0.018 82);
+  --sidebar-primary: oklch(0.81 0.1 82);
+  --sidebar-primary-foreground: oklch(0.17 0.02 60);
+  --sidebar-accent: oklch(0.29 0.028 70);
+  --sidebar-accent-foreground: oklch(0.95 0.018 82);
+  --sidebar-border: oklch(0.37 0.025 70);
+  --sidebar-ring: oklch(0.86 0.1 82);
+
+  /* Eras */
+  --archive: oklch(0.81 0.1 82);
+  --archive-surface: oklch(0.235 0.026 72);
+  --future: oklch(0.86 0.12 192);
+  --future-surface: oklch(0.2 0.035 225);
+  --future-wall: oklch(0.155 0.028 240);
+
+  /* Copilot statuses */
+  --status-allow: oklch(0.82 0.14 152);
+  --status-clarify: oklch(0.83 0.1 240);
+  --status-warn: oklch(0.86 0.14 88);
+  --status-refuse: oklch(0.74 0.17 25);
+
+  --plaque-shadow: 0 30px 60px -30px oklch(0 0 0 / 0.8), 0 0 0 1px oklch(1 0 0 / 0.04) inset;
+  --museum-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 @layer base {
@@ -152,5 +147,40 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 3px;
+  }
+}
+
+/* Small uppercase cartel label, as on a museum plaque. */
+@utility cartel {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Display serif. A low optical size keeps Bodoni's hairlines visible on dark walls. */
+@utility font-display {
+  font-family: "Bodoni Moda", Didot, "Times New Roman", serif;
+  font-variation-settings: "opsz" 11;
+}
+
+@utility preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
